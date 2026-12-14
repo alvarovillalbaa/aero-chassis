@@ -1,0 +1,10 @@
+{
+  "id": "ME-03",
+  "version": "1.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Does a fitted dynamic aero lag predict platform attitude better than a static map?",
+  "design": "Fit one common lag to low-frequency synthetic heave/pitch force observations from a two-time-scale response. Test new forcing frequencies and speeds against the two-pole generator for three passive platforms. Compare peak axle attitude excursion and best platform rank.",
+  "primary_metric": "Held-out absolute axle amplitude error in mm, setup selection disagreement.",
+  "reference": "https://www.jstage.jst.go.jp/article/jfst/14/2/14_2019jfst0012/_article",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
